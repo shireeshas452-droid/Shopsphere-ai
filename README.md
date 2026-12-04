@@ -2,8 +2,8 @@
 
 A personalized e-commerce storefront with rule-based recommendations and a shopping assistant chatbot, built as a frontend internship project.
 
-**Live demo:** YOUR-LIVE-LINK-HERE
-**Admin dashboard:** YOUR-LIVE-LINK-HERE/admin
+**Live demo:** https://shopsphere-ai-kappa.vercel.app/
+**Admin dashboard:** https://shopsphere-ai-kappa.vercel.app/admin
 
 ## Features
 
