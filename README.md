@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ShopSphere AI
 
-## Getting Started
+A personalized e-commerce storefront with rule-based recommendations and a shopping assistant chatbot, built as a frontend internship project.
 
-First, run the development server:
+**Live demo:** YOUR-LIVE-LINK-HERE
+**Admin dashboard:** YOUR-LIVE-LINK-HERE/admin
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun run dev
-```
+## Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Product catalog with live search
+- Wishlist with heart button (saved in the browser)
+- Cart with quantity change, remove and total price
+- Checkout form with validation (name, email, 10-digit phone, address)
+- Mock payment options (no real payment is made)
+- Order confirmation with order ID and order history
+- Recommendations: Recently Viewed and Similar Products
+- Rule-based shopping chatbot (understands words and prices, for example "beauty under 20")
+- Admin dashboard: order status updates, revenue, and a product stock table
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech stack
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+- Next.js 13 (App Router) and React
+- TypeScript
+- DummyJSON free API for product data
+- Browser localStorage for wishlist and orders
+- Deployed on Vercel
 
-## Learn More
+## How to run locally
 
-To learn more about Next.js, take a look at the following resources:
+1. Install Node.js (version 18 or higher)
+2. Clone the repository: `git clone https://github.com/shireeshas452-droid/Shopsphere-ai.git`
+3. Go to the folder: `cd Shopsphere-ai`
+4. Install packages: `npm install`
+5. Start the app: `npm run dev`
+6. Open http://localhost:3000
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- `app/page.tsx` - main shop page (products, wishlist, cart, checkout, recommendations, chatbot)
+- `app/admin/page.tsx` - admin dashboard
+- `app/layout.tsx` - page layout
 
-## Deploy on Vercel
+## Data and API
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Products come from `https://dummyjson.com/products` (free, no key needed)
+- Wishlist and orders are saved in localStorage, so there is no backend or database
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+## Limitations
+
+- Orders are stored only in the browser, so the admin page shows orders from the same browser
+- The chatbot works on simple keyword rules and does not use a real AI model
+- Payment is a demo only
+
+## Author
+
+Ura Shireesha, B.Tech (ECE), Siddhartha Institute of Engineering and Technology
